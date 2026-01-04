@@ -1,0 +1,3 @@
+Ok, now that i have actually a datastructure for holding a cells of the excel table loaded from input file. I want to evaluate all expressions
+
+In ParseAndCalculate i want to parse the string formula, i know that in formula there can be only binary infix operands : +, -, *,/ . All the operations need to be done whole number arithmetic. I want you to show me how to evaluate the splittedByOperands array of strings, i will nee

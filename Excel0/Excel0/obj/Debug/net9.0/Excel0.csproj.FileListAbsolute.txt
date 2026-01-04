@@ -1,0 +1,14 @@
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/bin/Debug/net9.0/Excel0
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/bin/Debug/net9.0/Excel0.deps.json
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/bin/Debug/net9.0/Excel0.runtimeconfig.json
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/bin/Debug/net9.0/Excel0.dll
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/bin/Debug/net9.0/Excel0.pdb
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/obj/Debug/net9.0/Excel0.GeneratedMSBuildEditorConfig.editorconfig
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/obj/Debug/net9.0/Excel0.AssemblyInfoInputs.cache
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/obj/Debug/net9.0/Excel0.AssemblyInfo.cs
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/obj/Debug/net9.0/Excel0.csproj.CoreCompileInputs.cache
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/obj/Debug/net9.0/Excel0.dll
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/obj/Debug/net9.0/refint/Excel0.dll
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/obj/Debug/net9.0/Excel0.pdb
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/obj/Debug/net9.0/Excel0.genruntimeconfig.cache
+/Users/simonfabus/Desktop/schule/4.rok/1.Semester/c#/DU/Excel0/Excel0/obj/Debug/net9.0/ref/Excel0.dll
